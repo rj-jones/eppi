@@ -13,6 +13,10 @@ What changed in each release. The format follows [Keep a Changelog](https://keep
 
 - The copy button beside an opponent's code, and clicking a replay's file path, now copy to the clipboard. Before, they said "Copied" and copied nothing.
 
+### Security
+
+- Updated `cookie` to 0.18.3, which fixes GHSA-8wcq-xq25-7fhm. Eppi lists the crate in `Cargo.lock` and doesn't build it, so no download was affected.
+
 ## [1.0.2] - 2026-11-11
 
 ### Fixed
