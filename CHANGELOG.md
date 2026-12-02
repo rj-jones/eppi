@@ -16,6 +16,7 @@ What changed in each release. The format follows [Keep a Changelog](https://keep
 ### Security
 
 - Updated `cookie` to 0.18.3, which fixes GHSA-8wcq-xq25-7fhm. Eppi lists the crate in `Cargo.lock` and doesn't build it, so no download was affected.
+- Updated `ws` to 8.23.0, which fixes GHSA-37g9-w4hg-h9qr. Only the stats check in `tools/verify-stats` uses it, and it isn't part of Eppi.
 
 ## [1.0.2] - 2026-11-11
 
